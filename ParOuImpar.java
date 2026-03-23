@@ -5,7 +5,7 @@ public class ParOuImpar {
       scanner sc = new Scanner(System.in);
 
       system.out.print("Digite um número: ");
-      int número = sc.nextInt9();
+      int número = sc.nextInt();
 
       if (numero % 2 == 0) {
         System.out.println("O número é PAR");
